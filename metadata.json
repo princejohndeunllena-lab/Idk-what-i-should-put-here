@@ -1,0 +1,8 @@
+{
+  "name": "Twister Lab",
+  "description": "Interactive physics sandbox tornado game with destructible structures, debris physics, dynamic weather, and custom storm controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
